@@ -1,0 +1,14 @@
+﻿# API ключове и настройки
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Виртуална среда
+venv/
+.venv/
+
+# IDE файлове
+.vs/
